@@ -14,3 +14,7 @@ If the owner says something new that contradicts a line, the owner wins: update 
 
 ## Purpose
 - A historic relic marking the beginning point. Nothing else (owner, 3 Dec 2026). Do not develop it further unless the owner asks.
+
+## Across all projects (17 Dec 2026)
+- "STep by step meand just that" (owner, 17 Dec 2026): one step per message, wait for the answer.
+- "update your tetsing procedute to catch EVERYHINTH" (owner, 17 Dec 2026): no app goes to the store without the full checklist in gordorio/tools/APP-RELEASE-CHECKLIST.md.
